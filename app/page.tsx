@@ -72,8 +72,8 @@ export default function Page() {
           </div>
 
           {/* Essence Section */}
-          <div className="relative h-[400px] rounded-[32px] p-6 flex flex-col border border-white/10 bg-[#0a0a0a]">
-            <div className="flex justify-between items-start mb-8">
+          <div className="relative h-[400px] rounded-[32px] p-6 flex flex-col border border-white/10 bg-[#0a0a0a] overflow-hidden">
+            <div className="flex justify-between items-start mb-8 z-10">
               <div className="px-4 py-2 rounded-full border border-white/20 text-[11px] font-semibold tracking-widest uppercase text-white">
                 / Essence
               </div>
@@ -82,7 +82,7 @@ export default function Page() {
               </button>
             </div>
 
-            <h2 className="text-3xl md:text-[34px] font-medium leading-[1.1] tracking-tight mb-8">
+            <h2 className="relative z-10 text-3xl md:text-[34px] font-medium leading-[1.1] tracking-tight mb-8">
               <div>
                 <span className="text-white">strong silhouettes</span>{" "}
                 <span className="text-zinc-500">cut</span>
