@@ -38,7 +38,7 @@ export default function Page() {
               />
             </div>
 
-            <div className="relative z-10 flex items-center justify-between text-[11px] font-semibold tracking-widest uppercase mt-auto pt-8">
+            <div className="relative z-10 flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-0 text-[11px] font-semibold tracking-widest uppercase mt-auto pt-8">
               <span>/ 100% Wool /</span>
               <div className="flex gap-2">
                 <div className="w-4 h-4 rounded-full bg-[#8b6b52] border border-black/10"></div>
@@ -97,17 +97,17 @@ export default function Page() {
             </h2>
 
             {/* Overlapping Circles Diagram */}
-            <div className="relative flex-1 w-full mt-4">
-              <div className="absolute bottom-0 left-0 w-[170px] h-[170px] rounded-full border border-white/20 flex items-center justify-center text-[10px] tracking-widest uppercase hover:border-white/50 transition-colors cursor-pointer bg-[#0a0a0a] z-10">
+            <div className="relative flex-1 w-full mt-4 min-h-[180px]">
+              <div className="absolute bottom-0 left-0 w-[140px] h-[140px] sm:w-[170px] sm:h-[170px] rounded-full border border-white/20 flex items-center justify-center text-[10px] tracking-widest uppercase hover:border-white/50 transition-colors cursor-pointer bg-[#0a0a0a] z-10">
                 / Sunglasses
               </div>
-              <div className="absolute top-[10px] left-[140px] w-[90px] h-[90px] rounded-full border border-white/20 flex items-center justify-center text-[10px] tracking-widest uppercase bg-[#0a0a0a] hover:border-white/50 transition-colors cursor-pointer z-20">
+              <div className="absolute top-[20px] left-[110px] sm:top-[10px] sm:left-[140px] w-[70px] h-[70px] sm:w-[90px] sm:h-[90px] rounded-full border border-white/20 flex items-center justify-center text-[10px] tracking-widest uppercase bg-[#0a0a0a] hover:border-white/50 transition-colors cursor-pointer z-20">
                 / Shoes
               </div>
-              <div className="absolute bottom-[10px] left-[140px] w-[90px] h-[90px] rounded-full border border-white/20 flex items-center justify-center text-[10px] tracking-widest uppercase bg-[#0a0a0a] hover:border-white/50 transition-colors cursor-pointer z-20">
+              <div className="absolute bottom-[10px] left-[110px] sm:bottom-[10px] sm:left-[140px] w-[70px] h-[70px] sm:w-[90px] sm:h-[90px] rounded-full border border-white/20 flex items-center justify-center text-[10px] tracking-widest uppercase bg-[#0a0a0a] hover:border-white/50 transition-colors cursor-pointer z-20">
                 / Bags
               </div>
-              <div className="absolute top-[50px] left-[210px] w-[110px] h-[110px] rounded-full border border-white/20 flex items-center justify-center text-[10px] tracking-widest uppercase bg-[#0a0a0a] hover:border-white/50 transition-colors cursor-pointer z-30">
+              <div className="absolute top-[50px] left-[160px] sm:top-[50px] sm:left-[210px] w-[90px] h-[90px] sm:w-[110px] sm:h-[110px] rounded-full border border-white/20 flex items-center justify-center text-[10px] tracking-widest uppercase bg-[#0a0a0a] hover:border-white/50 transition-colors cursor-pointer z-30">
                 / Accessories
               </div>
             </div>
@@ -135,7 +135,7 @@ export default function Page() {
           </div>
 
           {/* 3 Small Cards */}
-          <div className="grid grid-cols-3 gap-4 h-[220px]">
+          <div className="grid grid-cols-3 gap-2 sm:gap-4 h-[120px] sm:h-[220px]">
             <div className="relative rounded-[24px] overflow-hidden bg-[#e5e5e5] group">
               <Image 
                 src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=400&auto=format&fit=crop" 
@@ -163,14 +163,14 @@ export default function Page() {
           </div>
 
           {/* WNTD Card */}
-          <div className="relative h-[244px] rounded-[32px] bg-white text-black p-8 flex flex-col justify-between">
+          <div className="relative h-auto min-h-[244px] rounded-[32px] bg-white text-black p-6 sm:p-8 flex flex-col justify-between">
             <div className="flex justify-between items-start">
-              <h2 className="text-4xl font-black tracking-tighter">WNTD.</h2>
+              <h2 className="text-3xl sm:text-4xl font-black tracking-tighter">WNTD.</h2>
               <span className="text-zinc-300 font-mono text-xl">//</span>
             </div>
             
-            <div className="flex items-end justify-between gap-8 mt-8">
-              <div className="text-2xl leading-[1.1] tracking-tight max-w-[300px]">
+            <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-6 sm:gap-8 mt-8">
+              <div className="text-xl sm:text-2xl leading-[1.1] tracking-tight max-w-[300px]">
                 <div>
                   <span className="text-zinc-400">where</span>{" "}
                   <span className="font-medium">modern style</span>
@@ -183,7 +183,7 @@ export default function Page() {
                 </div>
               </div>
               
-              <button className="w-[100px] h-[100px] shrink-0 rounded-full bg-black text-white flex flex-col items-center justify-center gap-1 hover:bg-zinc-800 transition-colors group">
+              <button className="w-[80px] h-[80px] sm:w-[100px] sm:h-[100px] shrink-0 rounded-full bg-black text-white flex flex-col items-center justify-center gap-1 hover:bg-zinc-800 transition-colors group self-end sm:self-auto">
                 <ArrowUpRight size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 <span className="text-[10px] font-semibold tracking-widest uppercase mt-1">Shop Now</span>
               </button>
